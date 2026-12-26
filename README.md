@@ -12,6 +12,8 @@
 [![Kotlin](https://img.shields.io/badge/Kotlin-e9dcc3?style=flat-square&logo=kotlin&logoColor=8a6d4b&labelColor=fbf7ef)](#)
 [![Android](https://img.shields.io/badge/Android-f7f0e1?style=flat-square&logo=android&logoColor=8a6d4b&labelColor=fbf7ef)](https://developer.android.com)
 
+<img src="divider.svg" alt="" width="100%" />
+
 </div>
 
 I make small tools for my phone and laptop, mostly because existing ones annoyed me. If you like something here, use it.
@@ -22,12 +24,7 @@ Projects coming soon.
 
 <img src="https://skillicons.dev/icons?i=rust,kotlin,androidstudio,git,github,linux&theme=light" alt="Rust, Kotlin, Android Studio, Git, GitHub, and Linux" />
 
-<table>
-<tr>
-<td align="center"><img src="https://gitcard-studio.creativecode.com.co/api/stats?username=gentastic20&theme=glassmorphism" alt="Gen's GitHub stats" /></td>
-<td align="center"><img src="https://gitcard-studio.creativecode.com.co/api/rank?username=gentastic20&theme=glassmorphism" alt="Gen's GitHub rank" /></td>
-</tr>
-</table>
+<img src="divider.svg" alt="" width="100%" />
 
 </div>
 
