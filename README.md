@@ -22,9 +22,12 @@ Projects coming soon.
 
 <img src="https://skillicons.dev/icons?i=rust,kotlin,androidstudio,git,github,linux&theme=light" alt="Rust, Kotlin, Android Studio, Git, GitHub, and Linux" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gentastic20&theme=2077" alt="Gen's GitHub profile details" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gentastic20&theme=2077" alt="Gen's repositories per language" />
+<table>
+<tr>
+<td align="center"><img src="https://gitcard-studio.creativecode.com.co/api/stats?username=gentastic20&theme=glassmorphism" alt="Gen's GitHub stats" /></td>
+<td align="center"><img src="https://gitcard-studio.creativecode.com.co/api/rank?username=gentastic20&theme=glassmorphism" alt="Gen's GitHub rank" /></td>
+</tr>
+</table>
 
 </div>
 
