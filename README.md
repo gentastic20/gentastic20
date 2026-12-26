@@ -30,6 +30,6 @@ If this helped, buy me a coffee.
 
 <img src="upi-qr.jpeg" alt="UPI QR code" width="230" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffffff,35:f7f0e1,70:e9dcc3,100:d9c2a3&height=110&section=footer" alt="" width="100%" />
+<img src="footer.svg" alt="" width="100%" />
 
 </div>
