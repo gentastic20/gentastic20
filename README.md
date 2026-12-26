@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="banner.svg" alt="Gen" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="banner-light.svg" />
+  <img src="banner-light.svg" alt="Gen" width="100%" />
+</picture>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2600&pause=900&color=B08968&center=true&vCenter=true&width=620&lines=Android+automation;Shortcuts%2C+tools+I+want+to+exist;Rust%2C+Kotlin%2C+open+source;cat+person" alt="Android automation. Shortcuts, tools I want to exist. Rust, Kotlin, open source. cat person." />
 
@@ -17,6 +21,8 @@ Projects coming soon.
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=rust,kotlin,androidstudio,git,github,linux&theme=light" alt="Rust, Kotlin, Android Studio, Git, GitHub, and Linux" />
+
+<img src="cat.svg" alt="Cat" width="100%" />
 
 </div>
 
