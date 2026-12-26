@@ -12,6 +12,6 @@ Donations appreciated.
 
 UPI ID: `gentastic@slc`
 
-Note: QR code (`upi-qr.jpeg`) will be added in this repo.
+![UPI QR code](upi-qr.jpeg)
 
 Regards, Gen
