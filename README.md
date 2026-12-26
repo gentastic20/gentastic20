@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,35:071a33,70:0ea5e9,100:f8fafc&height=220&section=header&text=Gen&fontSize=84&fontColor=ffffff&animation=fadeIn&fontAlignY=42" alt="Gen" width="100%" />
+<img src="banner.svg" alt="Gen" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2600&pause=900&color=7DD3FC&center=true&vCenter=true&width=620&lines=Android+automation;Shortcuts%2C+tools+I+want+to+exist;Rust%2C+Kotlin%2C+open+source;cat+person" alt="Android automation. Shortcuts, tools I want to exist. Rust, Kotlin, open source. cat person." />
 
@@ -10,7 +10,7 @@
 
 </div>
 
-I make small tools for my phone and laptop, mostly because existing ones annoyed me. If something here saves you time, use it. I like cats.
+I make small tools for my phone and laptop, mostly because existing ones annoyed me. If something here saves you time, use it.
 
 Projects coming soon.
 
@@ -24,7 +24,7 @@ Projects coming soon.
 
 <div align="center">
 
-If this helped, buy me a coffee / help feed a cat.
+If this helped, buy me a coffee.
 
 **UPI:** `gentastic@slc`
 
