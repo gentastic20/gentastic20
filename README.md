@@ -12,7 +12,7 @@
 [![Kotlin](https://img.shields.io/badge/Kotlin-241c16?style=flat-square&logo=kotlin&logoColor=f5e6d3&labelColor=2a211c)](#)
 [![Android](https://img.shields.io/badge/Android-1a1512?style=flat-square&logo=android&logoColor=f5e6d3&labelColor=2a211c)](https://developer.android.com)
 
-<img src="divider.svg" alt="" width="100%" />
+<img src="divider.svg?v=2" alt="" width="100%" />
 
 </div>
 
@@ -24,7 +24,7 @@ Projects coming soon.
 
 <img src="https://skillicons.dev/icons?i=rust,kotlin,androidstudio,git,github,linux&theme=dark" alt="Rust, Kotlin, Android Studio, Git, GitHub, and Linux" />
 
-<img src="divider.svg" alt="" width="100%" />
+<img src="divider.svg?v=2" alt="" width="100%" />
 
 </div>
 
@@ -38,6 +38,6 @@ If this helped, buy me a coffee.
 
 <img src="upi-qr.jpeg" alt="UPI QR code" width="230" />
 
-<img src="footer.svg" alt="" width="100%" />
+<img src="footer.svg?v=2" alt="" width="100%" />
 
 </div>
