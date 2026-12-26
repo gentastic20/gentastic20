@@ -1,12 +1,17 @@
 # Gen
 
-MGS2 is the new reality. No point in caring about anything else.
+Building a liquid-glass Android bubble controller — Shortcuts for Android, automation, and AI.
 
-Gonna make what I like, for myself, and you can use what you like.
+Building fluid open-source stuff I actually want. Android Jarvis bubble in progress.
 
 ## Projects
 Coming soon.
 
+## Support / Donate
+Donations appreciated.
+
+UPI ID: `gentastic@slc`
+
+Note: QR code (`upi-qr.jpeg`) will be added in this repo.
+
 Regards, Gen
-
-
