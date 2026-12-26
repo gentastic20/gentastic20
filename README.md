@@ -22,8 +22,9 @@ Projects coming soon.
 
 <img src="https://skillicons.dev/icons?i=rust,kotlin,androidstudio,git,github,linux&theme=light" alt="Rust, Kotlin, Android Studio, Git, GitHub, and Linux" />
 
-<img src="https://github-readme-stats.vercel.app/api?username=gentastic20&show_icons=true&hide_border=true&count_private=true&bg_color=f7f0e1&title_color=b08968&text_color=5b4636&icon_color=b08968&border_color=e9dcc3" alt="Gen's GitHub stats" height="160" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gentastic20&layout=compact&hide_border=true&bg_color=f7f0e1&title_color=b08968&text_color=5b4636&border_color=e9dcc3" alt="Gen's most used languages" height="160" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gentastic20&theme=2077" alt="Gen's GitHub profile details" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gentastic20&theme=2077" alt="Gen's repositories per language" />
 
 <img src="cat.svg" alt="Cat" width="100%" />
 
