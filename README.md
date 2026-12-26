@@ -6,11 +6,11 @@
   <img src="banner-light.svg" alt="Gen" width="100%" />
 </picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2600&pause=900&color=B08968&center=true&vCenter=true&width=620&lines=tools+i+want+to+exist;open-source;fast+and+fluid;animation+and+aesthetic+centric" alt="tools i want to exist. open-source. fast and fluid. animation and aesthetic centric." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2600&pause=900&color=F5E6D3&center=true&vCenter=true&width=620&lines=tools+i+want+to+exist;open-source;fast+and+fluid;animation+and+aesthetic+centric" alt="tools i want to exist. open-source. fast and fluid. animation and aesthetic centric." />
 
-[![Rust](https://img.shields.io/badge/Rust-f3e9d7?style=flat-square&logo=rust&logoColor=8a6d4b&labelColor=fbf7ef)](#)
-[![Kotlin](https://img.shields.io/badge/Kotlin-e9dcc3?style=flat-square&logo=kotlin&logoColor=8a6d4b&labelColor=fbf7ef)](#)
-[![Android](https://img.shields.io/badge/Android-f7f0e1?style=flat-square&logo=android&logoColor=8a6d4b&labelColor=fbf7ef)](https://developer.android.com)
+[![Rust](https://img.shields.io/badge/Rust-1a1512?style=flat-square&logo=rust&logoColor=f5e6d3&labelColor=2a211c)](#)
+[![Kotlin](https://img.shields.io/badge/Kotlin-241c16?style=flat-square&logo=kotlin&logoColor=f5e6d3&labelColor=2a211c)](#)
+[![Android](https://img.shields.io/badge/Android-1a1512?style=flat-square&logo=android&logoColor=f5e6d3&labelColor=2a211c)](https://developer.android.com)
 
 <img src="divider.svg" alt="" width="100%" />
 
@@ -22,7 +22,7 @@ Projects coming soon.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=rust,kotlin,androidstudio,git,github,linux&theme=light" alt="Rust, Kotlin, Android Studio, Git, GitHub, and Linux" />
+<img src="https://skillicons.dev/icons?i=rust,kotlin,androidstudio,git,github,linux&theme=dark" alt="Rust, Kotlin, Android Studio, Git, GitHub, and Linux" />
 
 <img src="divider.svg" alt="" width="100%" />
 
